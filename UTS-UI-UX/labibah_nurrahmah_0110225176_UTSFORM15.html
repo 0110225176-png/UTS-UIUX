@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi Tempat Rekreasi Wisata</title>
+    <link rel="stylesheet" href="labibahnurrahmah0110225176UTSFORM15.css">
+</head>
+<body>
+    <div class="container">
+        <fieldset>Form Registrasi Tempat Rekreasi Wisata
+        
+            <form id="wisataForm">
+                <div class="form-group">
+                    <label for="namaWisata" class="label-colon">Nama Tempat Wisata</label>
+                    <input type="text" id="namaWisata" name="namaWisata" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="jenisWisata" class="label-colon">Jenis Wisata</label>
+                    <select id="jenisWisata" name="jenisWisata">
+                        <option value="Taman">Taman</option>
+                        <option value="Pantai">Pantai</option>
+                        <option value="Lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="deskripsiWisata" class="label-colon">Deskripsi Wisata</label>
+                    <textarea id="deskripsiWisata" name="deskripsiWisata" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="kontakPerson" class="label-colon">Kontak Person</label>
+                    <input type="text" id="kontakPerson" name="kontakPerson">
+                </div>
+
+                <div class="form-group">
+                    <label for="noTelpon" class="label-colon">No HP/Telpon</label>
+                    <input type="tel" id="noTelpon" name="noTelpon">
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="label-colon">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="alamatWeb" class="label-colon">Alamat Web</label>
+                    <input type="text" id="alamatWeb" name="alamatWeb" value="http://" placeholder="http://">
+                </div>
+
+                <div class="form-group">
+                    <label for="alamatLengkap" class="label-colon">Alamat Lengkap</label>
+                    <textarea id="alamatLengkap" name="alamatLengkap" rows="3"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="latitudeLongitude" class="label-colon">Latitude,Longitude</label>
+                    <input type="text" id="latitudeLongitude" name="latitudeLongitude">
+                </div>
+
+                <div class="button-group">
+                    <button type="submit">Daftar</button>
+                    <button type="button">Batal</button>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</body>
+</html>
